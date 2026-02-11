@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destination Details | Trip Planner</title>
+  <link rel="stylesheet" href="destination.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1 id="destinationName">Destination</h1>
+  </header>
+
+  <!-- Destination Hero Section -->
+  <section class="destination-hero">
+    <img id="destinationImage" alt="Destination image" />
+  </section>
+
+  <!-- Information Section -->
+  <section class="destination-info">
+    <div class="info-block">
+      <h2>Top Attractions</h2>
+      <ul id="attractionsList"></ul>
+    </div>
+
+    <div class="info-block">
+      <h2>Popular Restaurants</h2>
+      <ul id="restaurantsList"></ul>
+    </div>
+
+    <div class="info-block">
+      <h2>AI-Suggested Itinerary</h2>
+      <div id="itinerary"></div>
+    </div>
+  </section>
+
+  <!-- Booking Buttons -->
+  <section class="booking">
+    <h2>Book Your Trip</h2>
+    <div class="booking-buttons">
+      <a href="#" class="book-btn"><i class="fa-solid fa-plane"></i> Book Flight</a>
+      <a href="#" class="book-btn"><i class="fa-solid fa-bed"></i> Book Hotel</a>
+      <a href="#" class="book-btn"><i class="fa-solid fa-bus"></i> Book Bus</a>
+    </div>
+  </section>
+
+  <script src="destination.js"></script>
+</body>
+</html>

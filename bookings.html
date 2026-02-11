@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookings | Trip Planner</title>
+  <link rel="stylesheet" href="bookings.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+<body>
+  <header>
+    <h1>Bookings</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="trip-planner.html">Trip Planner</a>
+      <a href="bookings.html" class="active">Bookings</a>
+    </nav>
+  </header>
+
+  <!-- Tabs -->
+  <section class="tabs">
+    <button class="tab-btn active" data-tab="flights"><i class="fa-solid fa-plane"></i> Flights</button>
+    <button class="tab-btn" data-tab="hotels"><i class="fa-solid fa-bed"></i> Hotels</button>
+    <button class="tab-btn" data-tab="trains"><i class="fa-solid fa-train"></i> Trains</button>
+    <button class="tab-btn" data-tab="buses"><i class="fa-solid fa-bus"></i> Buses</button>
+  </section>
+
+  <!-- Search Forms -->
+  <section id="searchSection">
+    <!-- Flight Form -->
+    <form id="flights" class="search-form active">
+      <h2>Search Flights</h2>
+      <input type="text" placeholder="From" required />
+      <input type="text" placeholder="To" required />
+      <input type="date" required />
+      <button type="submit">Search Flights</button>
+    </form>
+
+    <!-- Hotel Form -->
+    <form id="hotels" class="search-form">
+      <h2>Search Hotels</h2>
+      <input type="text" placeholder="City or Location" required />
+      <input type="date" required />
+      <input type="date" required />
+      <button type="submit">Search Hotels</button>
+    </form>
+
+    <!-- Train Form -->
+    <form id="trains" class="search-form">
+      <h2>Search Trains</h2>
+      <input type="text" placeholder="From Station" required />
+      <input type="text" placeholder="To Station" required />
+      <input type="date" required />
+      <button type="submit">Search Trains</button>
+    </form>
+
+    <!-- Bus Form -->
+    <form id="buses" class="search-form">
+      <h2>Search Buses</h2>
+      <input type="text" placeholder="From City" required />
+      <input type="text" placeholder="To City" required />
+      <input type="date" required />
+      <button type="submit">Search Buses</button>
+    </form>
+  </section>
+
+  <!-- Results -->
+  <section class="results">
+    <h2>Available Options</h2>
+    <div id="resultsContainer" class="results-grid"></div>
+  </section>
+
+  <script src="bookings.js"></script>
+</body>
+</html>

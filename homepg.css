@@ -1,0 +1,134 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 80vh;
+  background: url("https://source.unsplash.com/1600x900/?travel,adventure") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.search-bar {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.search-bar input {
+  padding: 0.8rem 1rem;
+  width: 300px;
+  border: none;
+  border-radius: 5px 0 0 5px;
+}
+
+.search-bar button {
+  padding: 0.8rem 1.2rem;
+  background: #ff6b6b;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-bar button:hover {
+  background: #ff4c4c;
+}
+
+/* Destinations Section */
+.destinations {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.destinations h2 {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.destination-carousel {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.destination-card {
+  flex: 0 0 250px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.destination-card h3 {
+  padding: 1rem;
+}
+
+.destination-card:hover {
+  transform: scale(1.05);
+}
+
+/* Mood Board */
+.mood-board {
+  padding: 3rem 2rem;
+  background: #fff;
+  text-align: center;
+}
+
+.mood-board h2 {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.mood-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.mood-item img:hover {
+  transform: scale(1.1);
+}

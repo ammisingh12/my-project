@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Group Chatroom | Trip Planner</title>
+  <link rel="stylesheet" href="chatroom.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+<body>
+  <header>
+    <h1>Group Chatroom</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="trip-planner.html">Trip Planner</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="chatroom.html" class="active">Chatrooms</a>
+    </nav>
+  </header>
+
+  <!-- Chat Layout -->
+  <section class="chat-container">
+    <!-- Members List -->
+    <aside class="members">
+      <h2>Members</h2>
+      <ul id="membersList">
+        <li>👤 Amrita</li>
+        <li>👤 Akancha</li>
+        <li>👤 Abhilasha</li>
+        <li>👤 Aditya</li>
+        <li>👤 Ayush</li>
+      </ul>
+    </aside>
+
+    <!-- Chat Window -->
+    <div class="chat-window">
+      <div id="chatMessages" class="chat-messages"></div>
+      <div class="chat-input">
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="Type your message..."
+        />
+        <button id="sendBtn"><i class="fa-solid fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <script src="chatroom.js"></script>
+</body>
+</html>

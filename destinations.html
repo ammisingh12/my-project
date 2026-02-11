@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations | Trip Planner</title>
+  <link rel="stylesheet" href="destinations.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Explore Destinations</h1>
+  </header>
+
+  <!-- Filters Section -->
+  <section class="filters">
+    <h2>Filter Your Search</h2>
+    <div class="filter-options">
+      <div class="filter-group">
+        <label for="budget">Budget:</label>
+        <select id="budget">
+          <option value="any">Any</option>
+          <option value="low">Below ₹20,000</option>
+          <option value="mid">₹20,000 - ₹50,000</option>
+          <option value="high">Above ₹50,000</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="duration">Duration:</label>
+        <select id="duration">
+          <option value="any">Any</option>
+          <option value="short">1–3 Days</option>
+          <option value="medium">4–7 Days</option>
+          <option value="long">8+ Days</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="activity">Activities:</label>
+        <select id="activity">
+          <option value="any">Any</option>
+          <option value="beach">Beach</option>
+          <option value="mountain">Mountains</option>
+          <option value="adventure">Adventure</option>
+          <option value="heritage">Heritage</option>
+          <option value="shopping">Shopping</option>
+        </select>
+      </div>
+
+      <button id="applyFilters"><i class="fa-solid fa-filter"></i> Apply</button>
+    </div>
+  </section>
+
+  <!-- Destination Cards -->
+  <section class="destination-list" id="destinationList">
+    <!-- Cards will be dynamically generated -->
+  </section>
+
+  <script src="destinations.js"></script>
+</body>
+</html>
